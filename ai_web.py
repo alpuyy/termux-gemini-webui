@@ -5,7 +5,7 @@ import urllib.error
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 PORT = 8080
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-3.5-flash-lite"
 
 def load_key():
     for k in ("GEMINI_API_KEY", "GOOGLE_API_KEY"):
