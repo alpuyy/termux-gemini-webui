@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Termux Gemini WebUI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Gemini WebUI</h1>
+    <div class="controls">
+      <select id="model">
+        <option value="gemini-3.5-flash-lite" selected>3.5 Flash Lite</option>
+        <option value="gemini-3.8-flash">3.8 Flash</option>
+      </select>
+      <button class="btn-clear" id="clearBtn" type="button">Clear</button>
+    </div>
+  </header>
+  <div id="chat">
+    <div class="msg bot"><p>Halo! Gemini WebUI v2 sudah aktif. Ketik pertanyaan atau perintah kodingmu di bawah.</p></div>
+  </div>
+  <form id="form">
+    <textarea id="input" rows="1" placeholder="Ketik pesan..." required></textarea>
+    <button id="btn" type="submit">Kirim</button>
+  </form>
+<script src="script.js"></script>
+</body>
+</html>

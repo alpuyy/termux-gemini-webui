@@ -41,6 +41,28 @@ Antarmuka Web (Web UI) lokal yang ringan untuk Gemini AI, dirancang khusus untuk
    http://localhost:8080
    ```
 
+## Struktur Proyek
+```text
+termux-gemini-webui/
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── README.md
+├── ai_web.py
+├── static/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+└── tests/
+    └── test_ai_web.py
+```
+
+## Menjalankan Pengujian (Testing)
+Untuk memastikan stabilitas dan keamanan logika server, jalankan unit test dengan perintah:
+```bash
+python3 -m unittest discover tests
+```
+
 ## Tips Termux (Wakelock)
 Agar server tetap berjalan stabil di latar belakang saat layar Android mati atau aplikasi Termux diminimalkan, aktifkan Termux Wakelock:
 ```bash
